@@ -1,0 +1,201 @@
+order_id,product,category,unit_price,quantity,customer_age,country
+ORD-0001,Desk,Furniture,68.76,5,37.0,United States
+ORD-0002,Lamp,Furniture,115.2,7,24.0,United States
+ORD-0003,Lamp,Furniture,69.9,4,63.0,Germany
+ORD-0004,Notebook,Office Supplies,15.35,1,32.0,Germany
+ORD-0005,Tablet,Electronics,479.68,6,28.0,United States
+ORD-0006,Notebook,Office Supplies,14.7,1,51.0,United Kingdom
+ORD-0007,Printer Paper,Office Supplies,28.5,10,45.0,United Kingdom
+ORD-0008,Tablet,Electronics,392.21,2,36.0,Canada
+ORD-0009,Binder,Office Supplies,9.81,6,35.0,Germany
+ORD-0010,Desk,Furniture,506.85,3,56.0,Germany
+ORD-0011,Binder,Office Supplies,49.5,9,36.0,Germany
+ORD-0012,Tablet,Electronics,415.36,6,47.0,United States
+ORD-0013,Bookshelf,Furniture,209.47,8,47.0,Canada
+ORD-0014,Headphones,Electronics,91.32,9,56.0,United States
+ORD-0015,Filing Cabinet,Furniture,321.5,3,54.0,United Kingdom
+ORD-0016,Tablet,Electronics,323.04,7,60.0,United States
+ORD-0017,Notebook,Office Supplies,14.07,9,22.0,Germany
+ORD-0018,Bookshelf,Furniture,626.45,6,29.0,United States
+ORD-0019,Headphones,Electronics,486.65,3,54.0,Australia
+ORD-0020,Notebook,Office Supplies,31.23,3,45.0,Canada
+ORD-0021,Desk,Furniture,499.21,8,23.0,United States
+ORD-0022,Pens,Office Supplies,4.78,10,27.0,United States
+ORD-0023,Keyboard,Electronics,388.77,3,64.0,United Kingdom
+ORD-0024,Notebook,Office Supplies,43.88,7,35.0,Australia
+ORD-0025,Chair,Furniture,584.71,7,64.0,Germany
+ORD-0026,Filing Cabinet,Furniture,140.75,4,26.0,United States
+ORD-0027,Keyboard,Electronics,129.6,2,62.0,United States
+ORD-0028,Headphones,Electronics,58.66,4,39.0,Germany
+ORD-0029,Keyboard,Electronics,298.7,4,52.0,Canada
+ORD-0030,Monitor,Electronics,193.29,7,51.0,Canada
+ORD-0031,Desk,Furniture,95.46,6,28.0,United States
+ORD-0032,Pens,Office Supplies,22.25,5,51.0,United States
+ORD-0033,Notebook,Office Supplies,6.7,9,22.0,Australia
+ORD-0034,Tablet,Electronics,218.05,8,35.0,Canada
+ORD-0035,Monitor,Electronics,26.02,7,38.0,Australia
+ORD-0036,Stapler,Office Supplies,35.44,9,64.0,Germany
+ORD-0037,Pens,Office Supplies,48.5,10,56.0,United States
+ORD-0038,Keyboard,Electronics,251.47,9,32.0,United States
+ORD-0039,Laptop,Electronics,307.64,4,47.0,United States
+ORD-0040,Keyboard,Electronics,307.4,10,27.0,United Kingdom
+ORD-0041,Bookshelf,Furniture,751.03,4,64.0,Germany
+ORD-0042,Pens,Office Supplies,34.24,5,51.0,United States
+ORD-0043,Laptop,Electronics,242.69,10,28.0,United States
+ORD-0044,Pens,Office Supplies,46.8,2,37.0,United States
+ORD-0045,Bookshelf,Furniture,508.76,9,22.0,Germany
+ORD-0046,Desk,Furniture,754.2,3,38.0,United States
+ORD-0047,Chair,Furniture,254.26,10,35.0,Germany
+ORD-0048,Bookshelf,Furniture,429.06,5,25.0,United States
+ORD-0049,Printer Paper,Office Supplies,2.17,3,62.0,Australia
+ORD-0050,Notebook,Office Supplies,35.87,9,22.0,United States
+ORD-0051,Chair,Furniture,459.19,6,59.0,United Kingdom
+ORD-0052,Headphones,Electronics,198.21,1,44.0,United States
+ORD-0053,Headphones,Electronics,395.56,7,61.0,Germany
+ORD-0054,Tablet,Electronics,488.7,3,48.0,United States
+ORD-0055,Stapler,Office Supplies,40.51,4,39.0,United States
+ORD-0056,Printer Paper,Office Supplies,43.21,4,34.0,Canada
+ORD-0057,Pens,Office Supplies,12.7,4,47.0,United States
+ORD-0058,Binder,Office Supplies,32.79,7,65.0,Australia
+ORD-0059,Laptop,Electronics,441.59,5,33.0,United Kingdom
+ORD-0060,Laptop,Electronics,308.37,6,42.0,United Kingdom
+ORD-0061,Monitor,Electronics,452.26,4,38.0,United States
+ORD-0062,Lamp,Furniture,565.14,4,45.0,United Kingdom
+ORD-0063,Notebook,Office Supplies,17.07,2,41.0,United Kingdom
+ORD-0064,Stapler,Office Supplies,35.47,9,30.0,United States
+ORD-0065,Pens,Office Supplies,31.54,5,,United Kingdom
+ORD-0066,Pens,Office Supplies,22.63,10,60.0,Germany
+ORD-0067,Pens,Office Supplies,26.54,3,64.0,United States
+ORD-0068,Lamp,Furniture,301.39,4,65.0,United States
+ORD-0069,Laptop,Electronics,46.95,8,61.0,Canada
+ORD-0070,Notebook,Office Supplies,11.33,7,53.0,United States
+ORD-0071,Desk,Furniture,719.49,2,49.0,United States
+ORD-0072,Lamp,Furniture,398.41,9,37.0,Australia
+ORD-0073,Monitor,Electronics,342.1,9,60.0,United States
+ORD-0074,Notebook,Office Supplies,41.12,9,49.0,Canada
+ORD-0075,Monitor,Electronics,238.78,4,62.0,United States
+ORD-0076,Pens,Office Supplies,15.18,2,40.0,United States
+ORD-0077,Desk,Furniture,153.78,4,46.0,Germany
+ORD-0078,Monitor,Electronics,218.61,9,51.0,United Kingdom
+ORD-0079,Stapler,Office Supplies,45.43,10,23.0,Canada
+ORD-0080,Stapler,Office Supplies,2.28,6,41.0,Canada
+ORD-0081,Notebook,Office Supplies,37.88,9,60.0,Canada
+ORD-0082,Stapler,Office Supplies,25.31,7,43.0,Germany
+ORD-0083,Chair,Furniture,680.38,3,61.0,United Kingdom
+ORD-0084,Lamp,Furniture,547.25,2,63.0,United Kingdom
+ORD-0085,Laptop,Electronics,148.57,6,35.0,United Kingdom
+ORD-0086,Binder,Office Supplies,38.1,7,38.0,Canada
+ORD-0087,Lamp,Furniture,89.06,6,36.0,Germany
+ORD-0088,Desk,Furniture,615.67,4,34.0,Canada
+ORD-0089,Tablet,Electronics,249.94,2,58.0,Australia
+ORD-0090,Binder,Office Supplies,10.05,10,29.0,Canada
+ORD-0091,Printer Paper,Office Supplies,29.78,5,58.0,Germany
+ORD-0092,Pens,Office Supplies,5.65,4,28.0,Germany
+ORD-0093,Lamp,Furniture,654.15,10,24.0,United States
+ORD-0094,Printer Paper,Office Supplies,26.29,6,22.0,Canada
+ORD-0095,Monitor,Electronics,481.37,8,31.0,United Kingdom
+ORD-0096,Bookshelf,Furniture,511.93,9,52.0,United Kingdom
+ORD-0097,Bookshelf,Furniture,291.73,4,27.0,United States
+ORD-0098,Notebook,Office Supplies,31.3,7,43.0,United States
+ORD-0099,Monitor,Electronics,125.76,5,43.0,United States
+ORD-0100,Notebook,Office Supplies,2.49,4,27.0,United States
+ORD-0101,Chair,Furniture,567.96,8,50.0,Canada
+ORD-0102,Monitor,Electronics,353.6,5,64.0,United Kingdom
+ORD-0103,Bookshelf,Furniture,369.13,9,43.0,United States
+ORD-0104,Binder,Office Supplies,13.07,4,42.0,United States
+ORD-0105,Chair,Furniture,193.66,8,39.0,Germany
+ORD-0106,Lamp,Furniture,262.25,2,34.0,United States
+ORD-0107,Printer Paper,Office Supplies,35.98,3,39.0,United States
+ORD-0108,Pens,Office Supplies,32.62,8,28.0,Canada
+ORD-0109,Stapler,Office Supplies,23.14,3,25.0,United States
+ORD-0110,Laptop,Electronics,215.34,2,58.0,Germany
+ORD-0111,Keyboard,Electronics,475.83,2,37.0,United States
+ORD-0112,Lamp,Furniture,643.06,4,55.0,United States
+ORD-0113,Notebook,Office Supplies,49.52,5,58.0,Germany
+ORD-0114,Desk,Furniture,760.69,4,62.0,United States
+ORD-0115,Tablet,Electronics,107.56,2,32.0,United States
+ORD-0116,Filing Cabinet,Furniture,268.44,4,40.0,Germany
+ORD-0117,Printer Paper,Office Supplies,34.99,5,62.0,United Kingdom
+ORD-0118,Monitor,Electronics,79.52,4,63.0,United States
+ORD-0119,Laptop,Electronics,53.33,5,60.0,Germany
+ORD-0120,Stapler,Office Supplies,7.97,5,47.0,Australia
+ORD-0121,Stapler,Office Supplies,5.86,1,49.0,Germany
+ORD-0122,Laptop,Electronics,133.74,10,59.0,Australia
+ORD-0123,Bookshelf,Furniture,482.19,3,52.0,United Kingdom
+ORD-0124,Pens,Office Supplies,49.85,7,62.0,Canada
+ORD-0125,Binder,Office Supplies,21.6,6,64.0,United States
+ORD-0126,Stapler,Office Supplies,15.83,7,57.0,United States
+ORD-0127,Binder,Office Supplies,7.56,7,,Canada
+ORD-0128,Filing Cabinet,Furniture,359.94,4,55.0,United States
+ORD-0129,Filing Cabinet,Furniture,619.99,4,39.0,United Kingdom
+ORD-0130,Stapler,Office Supplies,7.83,10,37.0,Germany
+ORD-0131,Keyboard,Electronics,218.8,4,29.0,United Kingdom
+ORD-0132,Monitor,Electronics,468.01,5,54.0,Germany
+ORD-0133,Stapler,Office Supplies,13.7,9,31.0,United States
+ORD-0134,Chair,Furniture,698.02,5,48.0,United States
+ORD-0135,Printer Paper,Office Supplies,15.58,5,59.0,United Kingdom
+ORD-0136,Monitor,Electronics,280.83,6,43.0,United Kingdom
+ORD-0137,Binder,Office Supplies,43.74,4,58.0,United States
+ORD-0138,Printer Paper,Office Supplies,17.27,8,46.0,United States
+ORD-0139,Chair,Furniture,421.5,1,30.0,United Kingdom
+ORD-0140,Monitor,Electronics,72.36,8,22.0,Germany
+ORD-0141,Chair,Furniture,106.12,5,43.0,Germany
+ORD-0142,Headphones,Electronics,429.86,9,46.0,Australia
+ORD-0143,Notebook,Office Supplies,3.72,2,37.0,Germany
+ORD-0144,Laptop,Electronics,231.14,2,62.0,Germany
+ORD-0145,Headphones,Electronics,454.13,1,42.0,Canada
+ORD-0146,Stapler,Office Supplies,8.99,9,48.0,United Kingdom
+ORD-0147,Tablet,Electronics,62.51,7,61.0,Germany
+ORD-0148,Chair,Furniture,224.14,5,,United States
+ORD-0149,Binder,Office Supplies,34.53,3,26.0,United Kingdom
+ORD-0150,Bookshelf,Furniture,529.2,7,38.0,United Kingdom
+ORD-0151,Stapler,Office Supplies,7.12,7,58.0,United States
+ORD-0152,Bookshelf,Furniture,66.45,7,39.0,United States
+ORD-0153,Desk,Furniture,732.96,8,40.0,Canada
+ORD-0154,Pens,Office Supplies,32.56,10,38.0,Germany
+ORD-0155,Chair,Furniture,521.19,1,,Canada
+ORD-0156,Pens,Office Supplies,6.33,5,42.0,Germany
+ORD-0157,Keyboard,Electronics,441.32,6,55.0,United Kingdom
+ORD-0158,Headphones,Electronics,459.17,8,40.0,Germany
+ORD-0159,Monitor,Electronics,482.37,3,36.0,Canada
+ORD-0160,Notebook,Office Supplies,19.56,7,22.0,United States
+ORD-0161,Binder,Office Supplies,30.06,6,28.0,Germany
+ORD-0162,Lamp,Furniture,296.0,10,36.0,Germany
+ORD-0163,Binder,Office Supplies,33.16,2,,United States
+ORD-0164,Printer Paper,Office Supplies,6.67,9,30.0,United States
+ORD-0165,Lamp,Furniture,364.35,3,48.0,Germany
+ORD-0166,Filing Cabinet,Furniture,754.29,5,24.0,Germany
+ORD-0167,Pens,Office Supplies,43.06,2,65.0,United States
+ORD-0168,Bookshelf,Furniture,95.41,5,34.0,Australia
+ORD-0169,Printer Paper,Office Supplies,33.81,10,23.0,United States
+ORD-0170,Keyboard,Electronics,122.47,9,35.0,United Kingdom
+ORD-0171,Headphones,Electronics,392.83,10,22.0,United States
+ORD-0172,Keyboard,Electronics,144.06,3,,Germany
+ORD-0173,Headphones,Electronics,400.24,4,59.0,United States
+ORD-0174,Tablet,Electronics,377.32,9,29.0,Germany
+ORD-0175,Notebook,Office Supplies,30.5,8,54.0,United States
+ORD-0176,Lamp,Furniture,276.22,1,25.0,Australia
+ORD-0177,Printer Paper,Office Supplies,25.53,8,26.0,Canada
+ORD-0178,Laptop,Electronics,84.94,10,62.0,United Kingdom
+ORD-0179,Notebook,Office Supplies,27.47,8,54.0,Germany
+ORD-0180,Desk,Furniture,689.59,9,35.0,United Kingdom
+ORD-0181,Binder,Office Supplies,41.72,7,48.0,Germany
+ORD-0182,Binder,Office Supplies,19.97,3,65.0,Australia
+ORD-0183,Laptop,Electronics,230.14,6,30.0,United Kingdom
+ORD-0184,Lamp,Furniture,297.23,2,48.0,United States
+ORD-0185,Printer Paper,Office Supplies,48.48,10,41.0,United States
+ORD-0186,Tablet,Electronics,336.95,4,28.0,United States
+ORD-0187,Headphones,Electronics,297.7,7,57.0,Australia
+ORD-0188,Lamp,Furniture,69.69,5,23.0,United States
+ORD-0189,Binder,Office Supplies,18.85,3,31.0,United Kingdom
+ORD-0190,Laptop,Electronics,68.58,9,35.0,United States
+ORD-0191,Headphones,Electronics,173.03,6,58.0,United Kingdom
+ORD-0192,Tablet,Electronics,383.36,1,65.0,United States
+ORD-0193,Stapler,Office Supplies,31.14,7,39.0,United States
+ORD-0194,Stapler,Office Supplies,7.32,10,53.0,United Kingdom
+ORD-0195,Monitor,Electronics,492.61,1,22.0,United States
+ORD-0196,Headphones,Electronics,162.49,2,22.0,United Kingdom
+ORD-0197,Monitor,Electronics,277.98,4,54.0,United Kingdom
+ORD-0198,Printer Paper,Office Supplies,21.06,1,49.0,United States
+ORD-0199,Notebook,Office Supplies,22.61,7,62.0,United Kingdom
+ORD-0200,Headphones,Electronics,106.64,10,51.0,Canada
